@@ -1,0 +1,74 @@
+{
+  "snapshot_date": "2026-08-29",
+  "category": "jackson_hole_fed_chair_keynote",
+  "label": "杰克逊霍尔年会美联储主席主旨演讲",
+  "definition": "美联储现任主席在堪萨斯城联储年度杰克逊霍尔经济政策研讨会发表的主要讲话；不包含副主席、理事、地区联储主席或其他央行行长讲话。",
+  "events": [
+    {
+      "release_datetime_ny": "2016-08-26T10:00",
+      "speaker": "Janet L. Yellen",
+      "title": "The Federal Reserve’s Monetary Policy Toolkit: Past, Present, and Future",
+      "source": "https://www.federalreserve.gov/newsevents/speech/files/yellen20160826a.pdf"
+    },
+    {
+      "release_datetime_ny": "2017-08-25T10:00",
+      "speaker": "Janet L. Yellen",
+      "title": "Financial Stability a Decade after the Onset of the Crisis",
+      "source": "https://www.federalreserve.gov/newsevents/speech/files/yellen20170825a.pdf"
+    },
+    {
+      "release_datetime_ny": "2018-08-24T10:00",
+      "speaker": "Jerome H. Powell",
+      "title": "Monetary Policy in a Changing Economy",
+      "source": "https://www.federalreserve.gov/newsevents/speech/files/powell20180824a.pdf"
+    },
+    {
+      "release_datetime_ny": "2019-08-23T10:00",
+      "speaker": "Jerome H. Powell",
+      "title": "Challenges for Monetary Policy",
+      "source": "https://www.federalreserve.gov/newsevents/speech/files/powell20190823a.pdf"
+    },
+    {
+      "release_datetime_ny": "2020-08-27T09:10",
+      "speaker": "Jerome H. Powell",
+      "title": "New Economic Challenges and the Fed’s Monetary Policy Review",
+      "source": "https://www.federalreserve.gov/newsevents/speech/files/powell20200827a.pdf"
+    },
+    {
+      "release_datetime_ny": "2021-08-27T10:00",
+      "speaker": "Jerome H. Powell",
+      "title": "Monetary Policy in the Time of COVID",
+      "source": "https://www.federalreserve.gov/newsevents/speech/files/powell20210827a.pdf"
+    },
+    {
+      "release_datetime_ny": "2022-08-26T10:00",
+      "speaker": "Jerome H. Powell",
+      "title": "Monetary Policy and Price Stability",
+      "source": "https://www.federalreserve.gov/newsevents/speech/files/powell20220826a.pdf"
+    },
+    {
+      "release_datetime_ny": "2023-08-25T10:05",
+      "speaker": "Jerome H. Powell",
+      "title": "Inflation: Progress and the Path Ahead",
+      "source": "https://www.federalreserve.gov/newsevents/speech/files/powell20230825a.pdf"
+    },
+    {
+      "release_datetime_ny": "2024-08-23T10:00",
+      "speaker": "Jerome H. Powell",
+      "title": "Review and Outlook",
+      "source": "https://www.federalreserve.gov/newsevents/speech/files/powell20240823a.pdf"
+    },
+    {
+      "release_datetime_ny": "2025-08-22T10:00",
+      "speaker": "Jerome H. Powell",
+      "title": "Monetary Policy and the Fed’s Framework Review",
+      "source": "https://www.federalreserve.gov/newsevents/speech/powell20250822a.htm"
+    },
+    {
+      "release_datetime_ny": "2026-08-28T10:00",
+      "speaker": "Kevin Warsh",
+      "title": "In Our Time",
+      "source": "https://www.federalreserve.gov/newsevents/speech/files/warsh20260828a.pdf"
+    }
+  ]
+}

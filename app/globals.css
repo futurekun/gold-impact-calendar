@@ -421,7 +421,7 @@ a {
 .impact-ranking {
   display: grid;
   gap: 1px;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .rank-card {
@@ -809,6 +809,12 @@ footer {
 
   .method-strip {
     gap: 30px;
+  }
+}
+
+@media (min-width: 821px) and (max-width: 980px) {
+  .impact-ranking {
+    grid-template-columns: 1fr 1fr;
   }
 }
 

@@ -74,6 +74,7 @@ const verifiedCategories = [
     range: '0.73%',
     samples: 82,
     above: '100%',
+    significance: 'FDR q ≤ 0.00001',
   },
   {
     rank: '02',
@@ -83,24 +84,37 @@ const verifiedCategories = [
     range: '0.85%',
     samples: 124,
     above: '99.2%',
+    significance: 'FDR q ≤ 0.00001',
   },
   {
     rank: '03',
+    code: 'JACKSON HOLE',
+    title: '杰克逊霍尔主席主旨演讲',
+    multiple: 3.17,
+    range: '0.89%',
+    samples: 10,
+    above: '100%',
+    significance: '精确 p = 0.00098 · 年度小样本',
+  },
+  {
+    rank: '04',
     code: 'MINUTES',
     title: 'FOMC 会议纪要',
     multiple: 2.53,
     range: '0.32%',
     samples: 83,
     above: '92.8%',
+    significance: 'FDR q ≤ 0.00001',
   },
   {
-    rank: '04',
+    rank: '05',
     code: 'CPI',
     title: '美国消费者价格指数',
     multiple: 2.2,
     range: '0.62%',
     samples: 125,
     above: '92.0%',
+    significance: 'FDR q ≤ 0.00001',
   },
 ];
 
@@ -140,7 +154,7 @@ export default function Home() {
         </a>
         <div className="source-state">
           <span className="live-dot" />
-          仅四类核心事件 · 北京时间
+          仅五类核心事件 · 北京时间
         </div>
       </header>
 
@@ -230,7 +244,7 @@ export default function Home() {
               <article className="rank-card" key={category.code}>
                 <div className="rank-top">
                   <span className="rank-number">{category.rank}</span>
-                  <span className="significant-pill">FDR q ≤ 0.00001</span>
+                  <span className="significant-pill">{category.significance}</span>
                 </div>
                 <span className="rank-code">{category.code}</span>
                 <h3>{category.title}</h3>
@@ -251,6 +265,7 @@ export default function Home() {
           </div>
           <p className="scope-note">
             主指标为发布后首个30分钟高低振幅；对照同纽约钟点和同星期窗口。未达到“显著性通过且中位冲击≥2倍”的事件不展示、不提醒。
+            杰克逊霍尔类别严格限定为在任美联储主席的年会主旨演讲，主结果使用2016—2025年10个年度样本并排除触发研究的2026年观察。
           </p>
         </section>
 

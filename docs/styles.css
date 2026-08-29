@@ -103,7 +103,7 @@ a { color: inherit; text-decoration: none; }
 .row-number { color: rgba(255, 255, 255, 0.04); font-family: ui-monospace, monospace; font-size: 56px; font-weight: 700; position: absolute; right: 0; z-index: -1; }
 
 .validated-section { border-top: 1px solid var(--line); padding: 72px 0; }
-.impact-ranking { display: grid; gap: 1px; grid-template-columns: 1fr 1fr; }
+.impact-ranking { display: grid; gap: 1px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .rank-card {
   background: linear-gradient(145deg, rgba(227, 184, 74, 0.055), transparent 42%), var(--surface);
   border: 1px solid var(--line); min-height: 340px; padding: 30px;
@@ -175,6 +175,10 @@ footer { color: #6f6c66; display: flex; font-size: 10px; justify-content: space-
   .event-row { gap: 14px; grid-template-columns: 58px 80px minmax(0, 1fr); }
   .event-status { grid-column: 3; }
   .method-strip { gap: 30px; }
+}
+
+@media (min-width: 821px) and (max-width: 980px) {
+  .impact-ranking { grid-template-columns: 1fr 1fr; }
 }
 
 @media (max-width: 560px) {

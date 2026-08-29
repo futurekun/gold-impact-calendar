@@ -1,0 +1,59 @@
+{
+  "study": {
+    "generated_at": "2026-08-29T19:08:14.686251+08:00",
+    "event_date_snapshot": "2026-08-29",
+    "category": "jackson_hole_fed_chair_keynote",
+    "label": "杰克逊霍尔年会美联储主席主旨演讲",
+    "definition": "美联储现任主席在堪萨斯城联储年度杰克逊霍尔经济政策研讨会发表的主要讲话；不包含副主席、理事、地区联储主席或其他央行行长讲话。",
+    "instrument": "QGC# non-adjusted continuous COMEX GC",
+    "dataset": "Local minute CSV: QGC#_1min_20260828.csv",
+    "primary_metric": "exact release minute through +30 minutes high-low range divided by pre-event close",
+    "control_design": "nearest 12 before and 12 after non-event windows at the same New York clock minute and weekday",
+    "selection_warning": "The 2026 shock motivated this category test, so the primary historical assessment excludes 2026 and the 2026 observation is reported separately.",
+    "official_event_count": 11,
+    "valid_event_count": 11
+  },
+  "historical_2016_2025_primary": {
+    "valid_events": 10,
+    "median_event_range_pct": 0.8872199991143498,
+    "median_control_range_pct": 0.31977580547462686,
+    "median_multiple": 3.1707812552674195,
+    "median_multiple_ci95": [
+      2.4845560157080717,
+      4.821850571075039
+    ],
+    "events_above_control_median": 10,
+    "events_above_control_median_pct": 100.0,
+    "exact_sign_test_p_one_sided": 0.0009765625,
+    "exact_sign_flip_p_one_sided": 0.0009765625,
+    "passes_effect_and_significance_gate": true
+  },
+  "full_sample_2016_2026_descriptive": {
+    "valid_events": 11,
+    "median_event_range_pct": 0.9022322470249776,
+    "median_control_range_pct": 0.3305746090226227,
+    "median_multiple": 3.420142562033955,
+    "median_multiple_ci95": [
+      2.554442701533899,
+      4.382648657840834
+    ],
+    "events_above_control_median": 11,
+    "events_above_control_median_pct": 100.0,
+    "exact_sign_test_p_one_sided": 0.00048828125,
+    "exact_sign_flip_p_one_sided": 0.00048828125,
+    "passes_effect_and_significance_gate": true
+  },
+  "yesterday_2026": {
+    "event_time_beijing": "2026-08-28T22:00:00+08:00",
+    "event_range_pct": 2.314546430488463,
+    "control_median_range_pct": 0.5695777366039343,
+    "range_multiple": 4.063618153842841,
+    "signed_return_pct": -1.165861513687605
+  },
+  "limitations": [
+    "Only ten pre-2026 annual observations are available, so confidence intervals are wide.",
+    "The 2026 event cannot be treated as a clean out-of-sample test because its observed shock motivated the analysis.",
+    "The test measures abnormal volatility, not return direction or the causal contribution of individual sentences.",
+    "The non-adjusted continuous contract may be affected by contract-roll behavior; windows with fewer than 25 observed minutes are excluded."
+  ]
+}
