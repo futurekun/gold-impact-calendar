@@ -167,10 +167,13 @@ export default function Home() {
 
         <section className="evidence-grid" aria-labelledby="evidence-heading">
           <article className="evidence-card">
-            <div className="verified-stamp"><CheckCircle2 size={17} /> 已通过价格验证</div>
+            <div className="verified-stamp"><CheckCircle2 size={17} /> 单次冲击显著</div>
             <p className="section-index">02 / VERIFIED CASE</p>
             <h2 id="evidence-heading">杰克逊霍尔<br />美联储主席主旨演讲</h2>
             <p className="evidence-date">2026.08.28 · 22:00 北京时间</p>
+            <div className="category-warning">
+              事件类别尚未验证 <strong>n = 1</strong>
+            </div>
             <a
               className="text-link"
               href="https://www.federalreserve.gov/newsevents/speech/warsh20260828a.htm"
@@ -190,14 +193,25 @@ export default function Home() {
             <div className="impact-stats">
               <div><span>30分钟最大下探</span><strong>-1.46%</strong></div>
               <div><span>30分钟高低振幅</span><strong>2.03%</strong></div>
-              <div><span>常态振幅中位数</span><strong>0.36%</strong></div>
-              <div><span>对照样本百分位</span><strong>100%</strong></div>
+              <div><span>长期基准中位数</span><strong>0.219%</strong></div>
+              <div><span>单侧经验 p 值</span><strong>0.000407</strong></div>
+            </div>
+            <div className="significance-strip">
+              <div><span>对照区间</span><strong>2016.01—2026.08</strong></div>
+              <div><span>同钟点样本</span><strong>2,456</strong></div>
+              <div><span>中位数 95% CI</span><strong>0.212%—0.228%</strong></div>
+              <div><span>相对中位数</span><strong>9.25×</strong></div>
             </div>
             <div className="range-visual" aria-label="事件振幅为常态中位数的5.6倍">
               <div className="range-baseline"><span>常态</span><i /></div>
               <div className="range-event"><span>本次</span><i /></div>
             </div>
-            <p className="data-note">上海黄金期货主力连续 · 1分钟行情 · 40个同钟点对照样本</p>
+            <p className="data-note">
+              预先指定主指标：22:00—22:30高低振幅 · 单侧经验检验（+1有限样本修正）
+            </p>
+            <p className="data-note">
+              1年、3年、5年、全样本及同星期稳健性检验均无对照窗口超过本次；多事件筛选时必须另做FDR校正。
+            </p>
           </article>
         </section>
 
