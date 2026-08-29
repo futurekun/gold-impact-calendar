@@ -14,16 +14,16 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: '黄金事件雷达｜Gold Impact Radar',
-  description: '用黄金期货分钟价格验证重大宏观事件，只提醒真正可能引发剧烈波动的风险窗口。',
+  description: '用COMEX黄金期货分钟价格筛选重大事件，只提醒历史冲击达到常态2倍以上的风险窗口。',
   openGraph: {
     title: '黄金事件雷达｜Gold Impact Radar',
-    description: '重大事件，用价格证明。一个价格验证驱动的黄金风险日历。',
+    description: '过滤噪声，只留重点。一个价格验证驱动的黄金核心事件日历。',
     images: [{ url: '/og.png', width: 1672, height: 941, alt: '黄金事件雷达' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: '黄金事件雷达｜Gold Impact Radar',
-    description: '重大事件，用价格证明。一个价格验证驱动的黄金风险日历。',
+    description: '过滤噪声，只留重点。一个价格验证驱动的黄金核心事件日历。',
     images: ['/og.png'],
   },
 };

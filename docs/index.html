@@ -4,12 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#090a0c" />
-    <meta
-      name="description"
-      content="用黄金期货分钟价格验证重大宏观事件，只提醒真正可能引发剧烈波动的风险窗口。"
-    />
+    <meta name="description" content="用COMEX黄金期货分钟价格筛选重大事件，只提醒历史冲击达到常态2倍以上的风险窗口。" />
     <meta property="og:title" content="黄金事件雷达｜Gold Impact Radar" />
-    <meta property="og:description" content="重大事件，用价格证明。一个价格验证驱动的黄金风险日历。" />
+    <meta property="og:description" content="过滤噪声，只留重点。一个价格验证驱动的黄金核心事件日历。" />
     <meta property="og:image" content="./og.png" />
     <title>黄金事件雷达｜Gold Impact Radar</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
@@ -23,39 +20,39 @@
         <span>黄金事件雷达</span>
         <span class="brand-en">GOLD IMPACT RADAR</span>
       </a>
-      <div class="source-state"><span class="live-dot"></span>官方日历 · 北京时间</div>
+      <div class="source-state"><span class="live-dot"></span>仅四类核心事件 · 北京时间</div>
     </header>
 
     <main class="page-shell" id="top">
       <section class="hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">只提醒真正会让金价剧烈波动的事</p>
-          <h1>重大事件，不靠印象。<br /><span>用价格证明。</span></h1>
+          <p class="eyebrow">少而重要，只提醒真正影响金价的事件</p>
+          <h1>过滤噪声。<br /><span>只留重点。</span></h1>
           <p class="hero-description">
-            聚合官方事件时间，并用黄金期货分钟行情逐项检验。通过异常波动验证，才进入最高级提醒名单。
+            不照搬传统财经日历。只有历史分钟数据证明事件后首个30分钟显著放大，且波动至少达到常态2倍，才进入提醒名单。
           </p>
           <div class="principle-row">
-            <span>✓ 官方事件源</span><span>⌁ 事件研究验证</span><span>◷ Asia/Shanghai</span>
+            <span>✓ 官方事件源</span><span>⌁ 2016—2026 历史验证</span><span>◷ Asia/Shanghai</span>
           </div>
         </div>
 
         <article class="next-card">
           <div class="next-card-top">
-            <span class="label">NEXT RISK WINDOW</span><span class="candidate-pill">研究候选</span>
+            <span class="label">NEXT RISK WINDOW</span><span class="candidate-pill verified-pill">✓ 历史验证</span>
           </div>
-          <div class="next-event-name"><span>NFP</span><h2>美国非农就业报告</h2></div>
+          <div class="next-event-name"><span id="next-code">NFP</span><h2 id="next-title">美国非农就业报告</h2></div>
           <div class="countdown" id="countdown" aria-live="polite">正在校准北京时间</div>
           <div class="next-meta">
-            <div><span>北京时间</span><strong>09月04日 · 20:30</strong></div>
-            <div><span>风险等级</span><strong>极高候选</strong></div>
+            <div><span>北京时间</span><strong id="next-date">09月04日 · 20:30</strong></div>
+            <div><span>相对常态冲击</span><strong id="next-multiple">3.25×</strong></div>
           </div>
         </article>
       </section>
 
       <section class="section-block" aria-labelledby="upcoming-heading">
         <div class="section-heading">
-          <div><p class="section-index">01 / UPCOMING</p><h2 id="upcoming-heading">下一批重大事件</h2></div>
-          <p>时间来自美联储与美国劳工统计局官方日历</p>
+          <div><p class="section-index">01 / CORE CALENDAR</p><h2 id="upcoming-heading">下一批核心事件</h2></div>
+          <p>只显示已进入最高级提醒白名单的事件</p>
         </div>
 
         <div class="event-list">
@@ -64,10 +61,10 @@
             <div class="event-time"><b>◷</b><strong>20:30</strong><span>北京时间</span></div>
             <div class="event-main">
               <div class="event-title-line"><span class="event-code">NFP</span><h3>美国非农就业报告</h3></div>
-              <p>重点观察新增就业、失业率与工资增速相对预期的偏差。</p>
+              <p>就业、失业率与工资的预期差会迅速改变美联储利率定价。</p>
             </div>
             <div class="event-status">
-              <span>待历史样本验证</span>
+              <span class="verified-status">✓ 已验证 · 3.25×</span>
               <a href="https://www.bls.gov/schedule/news_release/empsit.htm" target="_blank" rel="noreferrer">官方来源 ↗</a>
             </div>
             <span class="row-number">01</span>
@@ -78,10 +75,10 @@
             <div class="event-time"><b>◷</b><strong>20:30</strong><span>北京时间</span></div>
             <div class="event-main">
               <div class="event-title-line"><span class="event-code">CPI</span><h3>美国消费者价格指数</h3></div>
-              <p>核心通胀的预期差通常先传导至美元与美债收益率。</p>
+              <p>消费者通胀直接牵动降息预期、美元与美债收益率。</p>
             </div>
             <div class="event-status">
-              <span>待历史样本验证</span>
+              <span class="verified-status">✓ 已验证 · 2.20×</span>
               <a href="https://www.bls.gov/schedule/news_release/cpi.htm" target="_blank" rel="noreferrer">官方来源 ↗</a>
             </div>
             <span class="row-number">02</span>
@@ -95,58 +92,78 @@
               <p>决议、点阵图与30分钟后的主席发布会构成连续风险窗口。</p>
             </div>
             <div class="event-status">
-              <span>待历史样本验证</span>
+              <span class="verified-status">✓ 已验证 · 5.14×</span>
               <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noreferrer">官方来源 ↗</a>
             </div>
             <span class="row-number">03</span>
           </article>
+
+          <article class="event-row">
+            <div class="event-date"><span>OCT</span><strong>08</strong></div>
+            <div class="event-time"><b>◷</b><strong>02:00</strong><span>北京时间</span></div>
+            <div class="event-main">
+              <div class="event-title-line"><span class="event-code">MINUTES</span><h3>FOMC 会议纪要</h3></div>
+              <p>会议细节与官员分歧可能改变市场对后续政策路径的判断。</p>
+            </div>
+            <div class="event-status">
+              <span class="verified-status">✓ 已验证 · 2.53×</span>
+              <a href="https://www.federalreserve.gov/monetarypolicy.htm" target="_blank" rel="noreferrer">官方来源 ↗</a>
+            </div>
+            <span class="row-number">04</span>
+          </article>
         </div>
       </section>
 
-      <section class="evidence-grid" aria-labelledby="evidence-heading">
-        <article class="evidence-card">
-          <div class="verified-stamp">✓ 单次冲击显著</div>
-          <p class="section-index">02 / VERIFIED CASE</p>
-          <h2 id="evidence-heading">杰克逊霍尔<br />美联储主席主旨演讲</h2>
-          <p class="evidence-date">2026.08.28 · 22:00 北京时间</p>
-          <div class="category-warning">事件类别尚未验证 <strong>n = 1</strong></div>
-          <a class="text-link" href="https://www.federalreserve.gov/newsevents/speech/warsh20260828a.htm" target="_blank" rel="noreferrer">查看美联储正式讲稿 ↗</a>
-        </article>
+      <section class="validated-section" aria-labelledby="evidence-heading">
+        <div class="section-heading">
+          <div><p class="section-index">02 / VERIFIED IMPACT</p><h2 id="evidence-heading">历史冲击强度</h2></div>
+          <p>COMEX黄金连续合约 · 发布后首个30分钟</p>
+        </div>
 
-        <article class="impact-card">
-          <div class="impact-direction"><span class="impact-arrow">↘</span><span>事件后15分钟</span><strong>-1.18%</strong></div>
-          <div class="impact-stats">
-            <div><span>30分钟最大下探</span><strong>-1.46%</strong></div>
-            <div><span>30分钟高低振幅</span><strong>2.03%</strong></div>
-            <div><span>长期基准中位数</span><strong>0.219%</strong></div>
-            <div><span>单侧经验 p 值</span><strong>0.000407</strong></div>
-          </div>
-          <div class="significance-strip">
-            <div><span>对照区间</span><strong>2016.01—2026.08</strong></div>
-            <div><span>同钟点样本</span><strong>2,456</strong></div>
-            <div><span>中位数 95% CI</span><strong>0.212%—0.228%</strong></div>
-            <div><span>相对中位数</span><strong>9.25×</strong></div>
-          </div>
-          <div class="range-visual" aria-label="事件振幅为常态中位数的5.6倍">
-            <div class="range-baseline"><span>常态</span><i></i></div>
-            <div class="range-event"><span>本次</span><i></i></div>
-          </div>
-          <p class="data-note">预先指定主指标：22:00—22:30高低振幅 · 单侧经验检验（+1有限样本修正）</p>
-          <p class="data-note">1年、3年、5年、全样本及同星期稳健性检验均无对照窗口超过本次；多事件筛选时必须另做FDR校正。</p>
-        </article>
+        <div class="impact-ranking">
+          <article class="rank-card">
+            <div class="rank-top"><span class="rank-number">01</span><span class="significant-pill">FDR q ≤ 0.00001</span></div>
+            <span class="rank-code">FOMC</span><h3>FOMC 利率决议</h3>
+            <div class="rank-impact"><strong>5.14×</strong><span>相对同钟点常态波动</span></div>
+            <div class="impact-bar"><i style="width: 100%"></i></div>
+            <dl class="rank-stats"><div><dt>30分钟中位振幅</dt><dd>0.73%</dd></div><div><dt>有效事件样本</dt><dd>82</dd></div><div><dt>高于对照中位数</dt><dd>100%</dd></div></dl>
+          </article>
+          <article class="rank-card">
+            <div class="rank-top"><span class="rank-number">02</span><span class="significant-pill">FDR q ≤ 0.00001</span></div>
+            <span class="rank-code">NFP</span><h3>美国非农就业报告</h3>
+            <div class="rank-impact"><strong>3.25×</strong><span>相对同钟点常态波动</span></div>
+            <div class="impact-bar"><i style="width: 63.2%"></i></div>
+            <dl class="rank-stats"><div><dt>30分钟中位振幅</dt><dd>0.85%</dd></div><div><dt>有效事件样本</dt><dd>124</dd></div><div><dt>高于对照中位数</dt><dd>99.2%</dd></div></dl>
+          </article>
+          <article class="rank-card">
+            <div class="rank-top"><span class="rank-number">03</span><span class="significant-pill">FDR q ≤ 0.00001</span></div>
+            <span class="rank-code">MINUTES</span><h3>FOMC 会议纪要</h3>
+            <div class="rank-impact"><strong>2.53×</strong><span>相对同钟点常态波动</span></div>
+            <div class="impact-bar"><i style="width: 49.2%"></i></div>
+            <dl class="rank-stats"><div><dt>30分钟中位振幅</dt><dd>0.32%</dd></div><div><dt>有效事件样本</dt><dd>83</dd></div><div><dt>高于对照中位数</dt><dd>92.8%</dd></div></dl>
+          </article>
+          <article class="rank-card">
+            <div class="rank-top"><span class="rank-number">04</span><span class="significant-pill">FDR q ≤ 0.00001</span></div>
+            <span class="rank-code">CPI</span><h3>美国消费者价格指数</h3>
+            <div class="rank-impact"><strong>2.20×</strong><span>相对同钟点常态波动</span></div>
+            <div class="impact-bar"><i style="width: 42.8%"></i></div>
+            <dl class="rank-stats"><div><dt>30分钟中位振幅</dt><dd>0.62%</dd></div><div><dt>有效事件样本</dt><dd>125</dd></div><div><dt>高于对照中位数</dt><dd>92.0%</dd></div></dl>
+          </article>
+        </div>
+        <p class="scope-note">主指标为发布后首个30分钟高低振幅；对照同纽约钟点和同星期窗口。未达到“显著性通过且中位冲击≥2倍”的事件不展示、不提醒。</p>
       </section>
 
       <section class="method-strip">
-        <div><p class="section-index">03 / ADMISSION RULE</p><h2>什么事件有资格进入最高级提醒？</h2></div>
+        <div><p class="section-index">03 / ADMISSION RULE</p><h2>最高级提醒只有一道窄门</h2></div>
         <ol>
-          <li><span>01</span>锁定官方公布的事件时点</li>
-          <li><span>02</span>计算5/15/30/60分钟金价反应</li>
-          <li><span>03</span>与同钟点历史波动分布比较</li>
-          <li><span>04</span>多次样本稳定异常后正式收录</li>
+          <li><span>01</span>官方来源锁定准确发布时间</li>
+          <li><span>02</span>统计发布后首个30分钟振幅</li>
+          <li><span>03</span>与同钟点、同星期窗口配对检验</li>
+          <li><span>04</span>FDR显著且冲击≥2倍才正式收录</li>
         </ol>
       </section>
 
-      <footer><span>开源研究项目 · 数据透明 · 结论可复现</span><span>仅用于市场研究，不构成投资建议</span></footer>
+      <footer><span>开源研究项目 · 少而重要 · 结论可复现</span><span>仅用于市场研究，不构成投资建议</span></footer>
     </main>
   </body>
 </html>
