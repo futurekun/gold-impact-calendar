@@ -2,6 +2,12 @@
 
 一个面向黄金交易者的开源重大事件日历。项目不按“市场印象”给事件贴标签，而是使用黄金期货分钟行情验证事件发生后的异常波动；只有通过多次样本检验的事件类别，才会进入最高级提醒名单。
 
+## 在线网页
+
+[打开 GitHub Pages 网页](https://futurekun.github.io/gold-impact-calendar/)
+
+可直接发布的静态网页位于 [`docs/`](docs/)，GitHub Pages 从 `main` 分支的该目录提供服务。React/Vinext 源码位于 [`app/`](app/)。
+
 ## 首版内容
 
 - 北京时间展示下一批 FOMC、美国 CPI 和非农就业报告
